@@ -17,15 +17,15 @@ logger = logging.getLogger(__name__)
 class Datasets:    
     open_db_managers = {}
     @staticmethod
-    def get_schema(schema_name, DATA_LIMIT=None):
-        return Datasets._get_schema(schema_name, SQLSample, DATA_LIMIT=DATA_LIMIT)
+    def get_schema(schema_name, DATA_LIMIT=None, START_IDX=0):
+        return Datasets._get_schema(schema_name, SQLSample, DATA_LIMIT=DATA_LIMIT, START_IDX=START_IDX)
 
     @staticmethod
-    def get_schema_pseudo(schema_name, DATA_LIMIT=None):
-        return Datasets._get_schema(schema_name, SQLPseudoSample, DATA_LIMIT=DATA_LIMIT)
+    def get_schema_pseudo(schema_name, DATA_LIMIT=None, START_IDX=0):
+        return Datasets._get_schema(schema_name, SQLPseudoSample, DATA_LIMIT=DATA_LIMIT, START_IDX=START_IDX)
 
     @staticmethod
-    def _get_schema(schema_name, sample_class, DATA_LIMIT=None):
+    def _get_schema(schema_name, sample_class, DATA_LIMIT=None, START_IDX=0):
         import schema.schema_llm_data as schema_llm_data
         if '~' in schema_name:
             schema_name, settings = schema_name.split('~')
@@ -42,7 +42,7 @@ class Datasets:
         with open(fn) as f:
             _schema_json_list = json.load(f)
         if DATA_LIMIT is not None:
-            _schema_json_list = _schema_json_list[:DATA_LIMIT]
+            _schema_json_list = _schema_json_list[START_IDX:START_IDX+DATA_LIMIT]
         schema_id = schema_name.split('_')[0]
         db_fn = str(env.dataset_paths.schema_databases) + '/schema_' + str(schema_id) + '_{0}.db'
         if db_fn not in Datasets.open_db_managers:
@@ -137,16 +137,18 @@ def get_dataset(dataset_args, tokenizer, is_train, verbose=True) -> 'DynamicBatc
     for key in string_representations.split(','):
         key = key.strip()
         DATA_LIMIT = None
+        START_IDX = 0
         if ':' in key:
-            key, DATA_LIMIT = key.split(':')
+            key, DATA_LIMIT, START_IDX = key.split(':')
             DATA_LIMIT = int(DATA_LIMIT)
+            START_IDX = int(START_IDX)
         # assert string_representations.count(key) == 1, f'Duplicate dataset found {key} in {string_representations}'  # TODO this is good to have but crashes for example val_1 and val_1_v2
         if key.startswith('schema_'):
             schema_id = key.split('_', 1)[1]
-            lst.extend(Datasets.get_schema(schema_id, DATA_LIMIT=DATA_LIMIT))
+            lst.extend(Datasets.get_schema(schema_id, DATA_LIMIT=DATA_LIMIT, START_IDX=START_IDX))
         elif key.startswith('schemapseudo_'):
             schema_id = key.split('_', 1)[1]
-            lst.extend(Datasets.get_schema_pseudo(schema_id, DATA_LIMIT=DATA_LIMIT))
+            lst.extend(Datasets.get_schema_pseudo(schema_id, DATA_LIMIT=DATA_LIMIT, START_IDX=START_IDX))
         else:
             raise ValueError('Unknown dataset ' + key)
 

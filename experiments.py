@@ -60,7 +60,7 @@ def main(**kwargs):
         pseudo_text = "pseudo"
 
     class dataset_args:
-        val_str = ','.join(f'schema{pseudo_text}_{i}_val{gpt_text}{mapping_text}:{sample_size}' for i in val_list)
+        val_str = ','.join(f'schema{pseudo_text}_{i}_val{gpt_text}{mapping_text}:{sample_size}:0' for i in val_list)
         max_inp_matrix_size = 800
         batchify_len = 400
         max_batch_size = 128

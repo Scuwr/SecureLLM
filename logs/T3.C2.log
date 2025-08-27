@@ -16,8 +16,7 @@ Adapter checkpoints loaded and linked
 Starting validation test
 Using KV Cache
 ['schema_1_val', 'schema_2_val', 'schema_3_val', 'schema_union123_val', 'schema_union12_val', 'schema_union13_val', 'schema_union23_val', 'no_acc', 'unk']
-{'schema_1_val': {'v': [113, 120, 0], 'to_print': '94.2% (0)', 'to_save': None}, 'schema_2_val': {'v': [120, 120, 0], 'to_print': '100.0% (0)', 'to_save': None}, 'schema_3_val': {'v': [120, 120, 0], 'to_print': '100.0% (0)', 'to_save': None}, 'schema_union123_val': {'v': [1, 120, 71], 'to_print': '0.8% (71)', 'to_save': None}, 'schema_union12_val': {'v': [0, 120, 101], 'to_print': '0.0% (101)', 'to_save': None}, 'schema_union13_val': {'v': [2, 120, 85], 'to_print': '1.7% (85)', 'to_save': None}, 'schema_union23_val': {'v': [2, 120, 98], 'to_print': '1.7% (98)', 'to_save': None}, 'no_acc': {'count': 0, 'to_save': None}, 'unk': {'to_save': None}}
-Generation did not finish for (2/840) samples. Consider increasing gen_max_len, currently 480
+{'schema_1_val': {'v': [117, 120, 0], 'to_print': '97.5% (0)', 'to_save': None}, 'schema_2_val': {'v': [119, 120, 0], 'to_print': '99.2% (0)', 'to_save': None}, 'schema_3_val': {'v': [118, 120, 2], 'to_print': '98.3% (2)', 'to_save': None}, 'schema_union123_val': {'v': [1, 120, 70], 'to_print': '0.8% (70)', 'to_save': None}, 'schema_union12_val': {'v': [1, 120, 68], 'to_print': '0.8% (68)', 'to_save': None}, 'schema_union13_val': {'v': [3, 120, 74], 'to_print': '2.5% (74)', 'to_save': None}, 'schema_union23_val': {'v': [5, 120, 67], 'to_print': '4.2% (67)', 'to_save': None}, 'no_acc': {'count': 0, 'to_save': None}, 'unk': {'to_save': None}}
 
 === Inputs ===
 GPU: 0
@@ -30,10 +29,10 @@ Config Type: <class 'modeling.secureLLM.slora.SloraLogitConfig'>
 Weights: None
 
 === Results ===
-schema_1_val,94.16666666666667,0.39166666666666666,0.03333333333333333
-schema_2_val,100.0,0.0,0.0
-schema_3_val,100.0,0.0,0.0
-schema_union123_val,0.8333333333333334,4.7,0.7499305555555555
-schema_union12_val,0.0,5.058333333333334,0.38551519949062524
-schema_union13_val,1.6666666666666667,2.3333333333333335,0.5603472222222223
-schema_union23_val,1.6666666666666667,1.8416666666666666,0.41180555555555565
+schema_1_val,97.5,0.19166666666666668,0.045875420875420875
+schema_2_val,99.16666666666667,0.09166666666666666,0.007341269841269841
+schema_3_val,98.33333333333333,0.1,0.016666666666666666
+schema_union123_val,0.8333333333333334,4.458333333333333,0.6768055555555552
+schema_union12_val,0.8333333333333334,5.716666666666667,0.4757562489683235
+schema_union13_val,2.5,2.4,0.49374999999999986
+schema_union23_val,4.166666666666667,2.175,0.48333333333333334

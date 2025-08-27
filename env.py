@@ -1,8 +1,8 @@
 from pathlib import Path
 import os
 
-home = Path(os.getcwd()).parent
-local = Path('SecureLLM')
+home = Path(os.getcwd()).parent / '..'
+local = Path('projects/SecureLLM')
 models = Path('models')
 
 
@@ -15,7 +15,7 @@ class model_paths:
     save_model_path = home / local / 'trained_models/trained_model_{0}.pt'
     vanilla_llama_dir = home / models / 'llama2/llama'
     vanilla_tokenizer_path = home / models / 'llama2/llama/tokenizer.model'
-    llama_hf_7b = home / models / 'llama2/llama_hf_converted/7b'
+    llama_hf_7b = home / models / 'llama2/hf/7B'
     llama_hf_70b = home / models / 'llama2/llama_hf_converted/70b'
 
 class qgen_paths:

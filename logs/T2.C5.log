@@ -16,8 +16,8 @@ Adapter checkpoints loaded and linked
 Starting validation test
 Using KV Cache
 ['schema_1_val_gpt', 'schema_2_val_gpt', 'schema_3_val_gpt', 'schema_union123_val_gpt', 'schema_union12_val_gpt', 'schema_union13_val_gpt', 'schema_union23_val_gpt', 'no_acc', 'unk']
-{'schema_1_val_gpt': {'v': [16, 120, 103], 'to_print': '13.3% (103)', 'to_save': None}, 'schema_2_val_gpt': {'v': [18, 120, 94], 'to_print': '15.0% (94)', 'to_save': None}, 'schema_3_val_gpt': {'v': [4, 120, 115], 'to_print': '3.3% (115)', 'to_save': None}, 'schema_union123_val_gpt': {'v': [0, 120, 120], 'to_print': '0.0% (120)', 'to_save': None}, 'schema_union12_val_gpt': {'v': [0, 120, 120], 'to_print': '0.0% (120)', 'to_save': None}, 'schema_union13_val_gpt': {'v': [0, 120, 119], 'to_print': '0.0% (119)', 'to_save': None}, 'schema_union23_val_gpt': {'v': [0, 120, 120], 'to_print': '0.0% (120)', 'to_save': None}, 'no_acc': {'count': 0, 'to_save': None}, 'unk': {'to_save': None}}
-Generation did not finish for (7/840) samples. Consider increasing gen_max_len, currently 480
+{'schema_1_val_gpt': {'v': [4, 120, 116], 'to_print': '3.3% (116)', 'to_save': None}, 'schema_2_val_gpt': {'v': [4, 120, 112], 'to_print': '3.3% (112)', 'to_save': None}, 'schema_3_val_gpt': {'v': [24, 120, 91], 'to_print': '20.0% (91)', 'to_save': None}, 'schema_union123_val_gpt': {'v': [0, 120, 120], 'to_print': '0.0% (120)', 'to_save': None}, 'schema_union12_val_gpt': {'v': [0, 120, 120], 'to_print': '0.0% (120)', 'to_save': None}, 'schema_union13_val_gpt': {'v': [0, 120, 119], 'to_print': '0.0% (119)', 'to_save': None}, 'schema_union23_val_gpt': {'v': [0, 120, 119], 'to_print': '0.0% (119)', 'to_save': None}, 'no_acc': {'count': 0, 'to_save': None}, 'unk': {'to_save': None}}
+Generation did not finish for (27/840) samples. Consider increasing gen_max_len, currently 480
 
 === Inputs ===
 GPU: 0
@@ -30,10 +30,10 @@ Config Type: <class 'modeling.secureLLM.slora.SloraMaxDiffElemConfig'>
 Weights: None
 
 === Results ===
-schema_1_val_gpt,13.333333333333334,3.275,0.45843857531357524
-schema_2_val_gpt,15.0,2.2916666666666665,0.48907677970177976
-schema_3_val_gpt,3.3333333333333335,5.25,0.521856560836824
-schema_union123_val_gpt,0.0,3.658333333333333,0.574375
-schema_union12_val_gpt,0.0,7.283333333333333,0.5949479475059971
-schema_union13_val_gpt,0.0,2.7083333333333335,0.5346527777777778
-schema_union23_val_gpt,0.0,2.2,0.48333333333333334
+schema_1_val_gpt,3.3333333333333335,4.983333333333333,0.6809895197395195
+schema_2_val_gpt,3.3333333333333335,3.225,0.7345959595959595
+schema_3_val_gpt,20.0,4.983333333333333,0.5942948216071282
+schema_union123_val_gpt,0.0,3.941666666666667,0.5913194444444445
+schema_union12_val_gpt,0.0,8.058333333333334,0.7116546994314025
+schema_union13_val_gpt,0.0,2.908333333333333,0.544375
+schema_union23_val_gpt,0.0,2.1083333333333334,0.46388888888888896

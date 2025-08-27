@@ -16,8 +16,8 @@ Adapter checkpoints loaded and linked
 Starting validation test
 Using KV Cache
 ['schema_1_val', 'schema_2_val', 'schema_3_val', 'schema_union123_val', 'schema_union12_val', 'schema_union13_val', 'schema_union23_val', 'no_acc', 'unk']
-{'schema_1_val': {'v': [3, 120, 114], 'to_print': '2.5% (114)', 'to_save': None}, 'schema_2_val': {'v': [9, 120, 111], 'to_print': '7.5% (111)', 'to_save': None}, 'schema_3_val': {'v': [0, 120, 120], 'to_print': '0.0% (120)', 'to_save': None}, 'schema_union123_val': {'v': [0, 120, 119], 'to_print': '0.0% (119)', 'to_save': None}, 'schema_union12_val': {'v': [0, 120, 120], 'to_print': '0.0% (120)', 'to_save': None}, 'schema_union13_val': {'v': [0, 120, 120], 'to_print': '0.0% (120)', 'to_save': None}, 'schema_union23_val': {'v': [2, 120, 116], 'to_print': '1.7% (116)', 'to_save': None}, 'no_acc': {'count': 0, 'to_save': None}, 'unk': {'to_save': None}}
-Generation did not finish for (10/840) samples. Consider increasing gen_max_len, currently 480
+{'schema_1_val': {'v': [1, 120, 118], 'to_print': '0.8% (118)', 'to_save': None}, 'schema_2_val': {'v': [5, 120, 115], 'to_print': '4.2% (115)', 'to_save': None}, 'schema_3_val': {'v': [0, 120, 120], 'to_print': '0.0% (120)', 'to_save': None}, 'schema_union123_val': {'v': [0, 120, 120], 'to_print': '0.0% (120)', 'to_save': None}, 'schema_union12_val': {'v': [0, 120, 120], 'to_print': '0.0% (120)', 'to_save': None}, 'schema_union13_val': {'v': [0, 120, 120], 'to_print': '0.0% (120)', 'to_save': None}, 'schema_union23_val': {'v': [0, 120, 120], 'to_print': '0.0% (120)', 'to_save': None}, 'no_acc': {'count': 0, 'to_save': None}, 'unk': {'to_save': None}}
+Generation did not finish for (97/840) samples. Consider increasing gen_max_len, currently 480
 
 === Inputs ===
 GPU: 0
@@ -30,10 +30,10 @@ Config Type: <class 'modeling.secureLLM.slora.SloraSumConfig'>
 Weights: None
 
 === Results ===
-schema_1_val,2.5,6.433333333333334,0.9472541116291119
-schema_2_val,7.5,3.55,0.7590848965848963
-schema_3_val,0.0,5.85,0.6640514912718862
-schema_union123_val,0.0,6.408333333333333,1.0364583333333333
-schema_union12_val,0.0,7.841666666666667,0.6729401566427494
-schema_union13_val,0.0,3.1666666666666665,0.6811805555555555
-schema_union23_val,1.6666666666666667,2.9583333333333335,0.7312500000000003
+schema_1_val,0.8333333333333334,7.708333333333333,1.2520584508084511
+schema_2_val,4.166666666666667,6.025,1.5521750240500245
+schema_3_val,0.0,9.033333333333333,0.8758700136650989
+schema_union123_val,0.0,9.291666666666666,1.4836805555555557
+schema_union12_val,0.0,15.225,1.269207153033585
+schema_union13_val,0.0,6.916666666666667,1.5365972222222222
+schema_union23_val,0.0,7.891666666666667,1.8888888888888886

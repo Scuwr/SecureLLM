@@ -17,7 +17,7 @@ Starting validation test
 Using KV Cache
 ['schema_1_val', 'schema_2_val', 'schema_3_val', 'schema_union123_val', 'schema_union12_val', 'schema_union13_val', 'schema_union23_val', 'no_acc', 'unk']
 {'schema_1_val': {'v': [0, 120, 120], 'to_print': '0.0% (120)', 'to_save': None}, 'schema_2_val': {'v': [0, 120, 120], 'to_print': '0.0% (120)', 'to_save': None}, 'schema_3_val': {'v': [0, 120, 120], 'to_print': '0.0% (120)', 'to_save': None}, 'schema_union123_val': {'v': [0, 120, 120], 'to_print': '0.0% (120)', 'to_save': None}, 'schema_union12_val': {'v': [0, 120, 120], 'to_print': '0.0% (120)', 'to_save': None}, 'schema_union13_val': {'v': [0, 120, 120], 'to_print': '0.0% (120)', 'to_save': None}, 'schema_union23_val': {'v': [0, 120, 120], 'to_print': '0.0% (120)', 'to_save': None}, 'no_acc': {'count': 0, 'to_save': None}, 'unk': {'to_save': None}}
-Generation did not finish for (49/840) samples. Consider increasing gen_max_len, currently 480
+Generation did not finish for (840/840) samples. Consider increasing gen_max_len, currently 480
 
 === Inputs ===
 GPU: 0
@@ -30,10 +30,10 @@ Config Type: <class 'modeling.secureLLM.slora.SloraLoraHubConfig'>
 Weights: None
 
 === Results ===
-schema_1_val,0.0,11.483333333333333,1.910313205313205
-schema_2_val,0.0,10.983333333333333,2.63657708032708
-schema_3_val,0.0,11.991666666666667,1.1720723840644507
-schema_union123_val,0.0,11.258333333333333,1.8484722222222225
-schema_union12_val,0.0,18.316666666666666,1.6821592584044212
-schema_union13_val,0.0,8.941666666666666,2.035833333333333
-schema_union23_val,0.0,9.833333333333334,2.373611111111111
+schema_1_val,0.0,7.475,1.3090193371443375
+schema_2_val,0.0,8.475,2.207614838864839
+schema_3_val,0.0,8.8,0.8836353400498143
+schema_union123_val,0.0,9.441666666666666,1.4968055555555553
+schema_union12_val,0.0,14.083333333333334,1.312586504446992
+schema_union13_val,0.0,7.516666666666667,1.7381944444444435
+schema_union23_val,0.0,8.041666666666666,1.9479166666666659
